@@ -5,7 +5,7 @@
 呼嚕、喝水的咕嚕、做夢時的小小哼聲——這些每天都聽得到的聲音，總有一天會想再聽一次。
 **毛孩聲音收藏館**讓你把毛孩的每一聲，收成一卷專屬的卡匣。
 
-👉 **立即使用：[petsound.needtodeco.com](https://petsound.needtodeco.com)**　｜　← [回到作品集](https://pichun21.github.io)
+👉 **立即使用：[petsound.needtodeco.com](https://petsound.needtodeco.com)**　｜　← [回到作品集](https://needtodeco.com)
 
 ![毛孩聲音收藏館](og.jpg)
 
@@ -52,12 +52,12 @@ python3 -m http.server 8000
 ---
 
 <p align="center">
-  <a href="https://pichun21.github.io"><img src="need-to-deco-logo.png" alt="need to deco." width="120"></a>
+  <a href="https://needtodeco.com"><img src="need-to-deco-logo.png" alt="need to deco." width="120"></a>
 </p>
 
 <p align="center">
-  由 <a href="https://pichun21.github.io"><b>need to deco.</b></a> 設計與製作<br>
-  <a href="https://pichun21.github.io">← 回到作品集</a>　·　<a href="https://petsound.needtodeco.com">開啟網站</a>
+  由 <a href="https://needtodeco.com"><b>need to deco.</b></a> 設計與製作<br>
+  <a href="https://needtodeco.com">← 回到作品集</a>　·　<a href="https://petsound.needtodeco.com">開啟網站</a>
 </p>
 
 <p align="center"><sub>© 2026 need to deco. All rights reserved.</sub></p>
